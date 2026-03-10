@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgba(55, 194, 37, 0.479);
+    color: rgb(8, 72, 190);
+    font-size: 30px;
+    text-align: center;
+
+}
+img {
+    width: 150px;
+    
+}
